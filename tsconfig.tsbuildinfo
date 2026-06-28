@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/components/Feed.tsx","./src/components/Header.tsx","./src/components/PaperCard.tsx","./src/components/PaperDetail.tsx","./src/components/RightSidebar.tsx","./src/components/Sidebar.tsx","./src/components/Tabs.tsx","./src/data/staticData.ts","./src/utils/thumbnail.ts"],"version":"5.9.3"}
